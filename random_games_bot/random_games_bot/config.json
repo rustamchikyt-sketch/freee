@@ -1,0 +1,12 @@
+{
+  "notifications": {
+    "opened": true,
+    "cooldown": true,
+    "errors": true,
+    "screenshot": true,
+    "startup": true
+  },
+  "accounts": [
+    { "name": "main", "session": "session" }
+  ]
+}

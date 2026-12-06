@@ -1,0 +1,225 @@
+Connect
+0 Stars
+Free Case
+
+You have: 0 cases
+
+15
+10
+7
+5
+3
+2
+1
+50
+30
+25
+20
+15
+10
+7
+5
+3
+2
+1
+х1
+х2
+х3
+Fast mode
+Available at 11:29
+Available again: 07.12.2026, 11:29:32
+Requirements
+Random Games
+Subscription confirmed
+Open
+Case contents
+605
+489
+488
+468
+453
+444
+424
+411
+407
+407
+402
+398
+398
+388
+384
+379
+378
+375
+375
+374
+374
+374
+374
+372
+50
+30
+25
+20
+15
+10
+7
+5
+3
+2
+1
+Home
+Cases
+Leaders
+Profile
+Home
+Cases
+Leaders
+Profile
+Model
+Emerald
+2.5%
+Symbol
+Sobakins
+2.5%
+Background
+Space Gray
+2.5%
+Average price
+3.98 TON
+~ $1.23
+10
+Open
+Price
+Reset
+Collections
+Reset
+Background
+Reset
+Wallet
+Top up
+Withdraw
+
+Your wallet balance
+
+0
+To wager:
+0
+
+Enter top-up amount
+
+50
+250
+500
+
+Best value packs
+
+Loading bonuses…
+
+2500
+5000
+10000
+0
+0
+Deposit with gifts
+Wallet
+Top up
+Withdraw
+
+Your wallet balance
+
+0
+Available:
+0
+
+Enter withdrawal amount
+
+Minimum amount: 100 Stars
+
+0
+0%
+0
+15%
+Confirm withdrawal
+
+Withdraw
+
+0
+
+You get
+
+0
+
+Service fee: 15%
+
+Swipe right
+
+Gift withdrawal
+
+Important!
+
+Send any message to @BankRelayer first, otherwise Telegram won't let us send the gift.
+
+@BankRelayer
+Withdrawal cost:
+25
+Telegram Stars
+Payment via the standard Telegram invoice
+Stars from your in-app balance
+Deducted from your in-app balance
+
+In-app balance: 0 Stars
+
+WITHDRAW
+
+Gift on hold
+
+This gift was purchased through the Telegram store and has a waiting period before it can be transferred.
+
+0
+days
+
+Available for withdrawal: —
+
+Got it
+Sell gift
+
+You can sell this gift to the system. The funds will be credited to your Stars balance.
+
+Gift appraisal
+
+Paste a link to an NFT gift
+
+Appraise gift
+
+Create raffle
+
+Choose a giveaway format
+
+Paid giveaway
+A gift from your inventory; entry with tickets
+Free giveaway
+Free entry, with your gifts and Stars as prizes
+
+--- LOG ---
+console.log: [Telegram.WebView] > postEvent web_app_set_header_color {color_key: bg_color}
+console.log: [Telegram.WebView] > postEvent web_app_set_bottom_bar_color {color: #ffffff}
+console.log: [Telegram.WebView] > postEvent web_app_request_theme 
+console.log: [Telegram.WebView] > postEvent web_app_request_viewport 
+console.log: [Telegram.WebView] > postEvent web_app_request_safe_area 
+console.log: [Telegram.WebView] > postEvent web_app_request_content_safe_area 
+console.log: [Telegram.WebView] > postEvent web_app_request_fullscreen 
+console.log: [Telegram.WebView] > postEvent web_app_ready 
+console.log: [Telegram.WebView] > postEvent web_app_expand 
+console.log: [Telegram.WebView] > postEvent web_app_set_header_color {color: #0a0b0e}
+console.log: [Telegram.WebView] > postEvent web_app_set_background_color {color: #0a0b0e}
+console.log: [Telegram.WebView] > postEvent web_app_set_bottom_bar_color {color: #0a0b0e}
+console.log: [Telegram.WebView] > postEvent web_app_setup_secondary_button {is_visible: false}
+console.log: [socket] initData available: true
+console.log: [Telegram.WebView] > postEvent web_app_setup_swipe_behavior {allow_vertical_swipe: false}
+console.error: Permissions policy violation: unload is not allowed in this document.
+console.log: [RaffleCards] Gift: 12397 Flying Broom prizes: [Object, Object, Object] imageUrl: /gift-img/flyingbroom-22513.jpg
+console.error: Failed to load resource: the server responded with a status of 404 ()
+console.error: Failed to load resource: the server responded with a status of 404 ()
+console.log: [Telegram.WebView] > postEvent web_app_trigger_haptic_feedback {type: selection_change}
+console.log: [Telegram.WebView] > postEvent web_app_setup_back_button {is_visible: true}
